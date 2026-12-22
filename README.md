@@ -41,6 +41,7 @@
 ### 🚀 Run Locally
 
 ```bash
+py -3.12 -m venv .venv
 pip install opencv-python numpy pygame
 python color_eye.py
 ```
